@@ -1,0 +1,5 @@
+Model	        Runs	        Notes
+inkling-2-mini	Local	26B; tools and vision; ~19–20 GB download
+hy4	            Cloud	770B; tools and vision
+mimo-v2.6	    Local	9B; designed for coding and agents; ~6.6–8.7 GB
+lfm3	        Local	1.7B; lightweight tool calling; ~1.1–1.7 GB

@@ -1,0 +1,12 @@
+langchain
+langchain-ollama
+langchain-openai
+langchain-core
+langchain-community
+langchain-classic
+pydantic
+python-dotenv
+torch
+transformers
+tiktoken
+openai
